@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cours d'allemand · DWD Akademie</title>
+<meta name="claude:search" content="Multi-page website for DWD Akademie, a language and training center in downtown Tunis. Pages cover German courses with prices, Ausbildung and Chancenkarte support, a new study-in-Italy visa and pre-enrollment service, English, French, Spanish and Italian classes, and an enrollment form. Dark hero sections with red and gold light, Italian green on the Italy page, in French, English and Arabic.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Cours d'allemand de A1.1 à B2.2 à Tunis : tarifs par module, heures et livres.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Readex+Pro:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="announce" hidden>
+  <a href="italie.html" class="wrap"><b data-i18n="new_label">Nouveau</b><span data-i18n="announce"></span><u data-i18n="announce_link">Découvrir</u></a>
+</div>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="index.html" aria-label="DWD Akademie">
+      <span class="brand-mark"><span class="brand-dwd">DWD</span><span class="brand-name">Akademie</span></span>
+      <span class="flagline" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="brand-tag">Dein Weg nach Deutschland</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="Navigation">
+      <a href="index.html" data-nav="home" data-i18n="nav_home">Accueil</a>
+      <a href="allemand.html" data-nav="german" data-i18n="nav_german">Allemand</a>
+      <a href="ausbildung.html" data-nav="ausbildung" data-i18n="nav_ausbildung">Ausbildung</a>
+      <a href="italie.html" data-nav="italy"><span data-i18n="nav_italy">Italie</span><span class="new-pill" data-i18n="new_label">Nouveau</span></a>
+      <a href="langues.html" data-nav="languages" data-i18n="nav_languages">Langues</a>
+      <a href="contact.html" data-nav="contact" data-i18n="nav_contact">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <div class="lang-switch" role="group" aria-label="Langue / Language / اللغة">
+        <button type="button" id="lang-fr" data-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" id="lang-en" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" id="lang-ar" data-lang="ar" aria-pressed="false">عربي</button>
+      </div>
+      <a href="contact.html" class="btn btn-red btn-sm header-cta" data-i18n="cta_enroll">S'inscrire</a>
+      <button type="button" class="menu-btn" id="menuBtn" aria-controls="mainNav" aria-expanded="false" aria-label="Menu">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main data-page="german">
+<section class="night page-hero">
+  <div class="gridlines"></div><div class="blob red"></div><div class="blob gold"></div>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html" data-i18n="nav_home">Accueil</a><span aria-hidden="true">/</span><span data-i18n="nav_german"></span></nav>
+    <div class="page-hero-grid">
+      <div>
+        <span class="eyebrow" style="color:var(--gold)">Deutsch · <span class="ltr" data-c="route"></span></span>
+        <h1 data-i18n="de_title" style="margin-top:14px"></h1>
+        <p class="lead" data-i18n="de_lead"></p>
+        <div class="ctas"><a class="btn btn-red" href="contact.html#german"><span data-i18n="c_btn1"></span> <svg class="arr" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn btn-ghost" href="#tarifs" data-i18n="see_prices"></a></div>
+      </div>
+      <div class="hero-stat"><b class="num" data-c="total-price"></b><span data-i18n="de_stat"></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="tarifs">
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow" data-i18n="de_tbl_eyebrow"></span><h2 data-i18n="de_tbl_title"></h2></div>
+    <div class="de-grid">
+      <div class="levels">
+        <div class="levels-head"><span data-i18n="th_level"></span><span data-i18n="th_hours"></span><span data-i18n="th_price"></span></div>
+        <div id="levelRows"></div>
+        <div class="levels-foot" id="bookNote"></div>
+      </div>
+      <aside class="total-card">
+        <span class="label"><span data-i18n="total_label"></span> · <span class="ltr" data-c="route"></span></span>
+        <span class="total-big num" data-c="total-price"></span>
+        <div class="total-line"><span data-i18n="total_hours"></span><b class="num" data-c="total-hours"></b></div>
+        <div class="total-line"><span data-i18n="total_books"></span><b class="num" data-c="total-books"></b></div>
+        <a href="contact.html#german" class="btn btn-red"><span data-i18n="c_btn1"></span> <svg class="arr" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="section surface">
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow" data-i18n="g_eyebrow"></span><h2 data-i18n="g_title"></h2></div>
+    <div class="goals" data-list="goals" data-tpl="goals"></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="section-head" style="margin:0"><span class="eyebrow" data-i18n="in_eyebrow"></span><h2 data-i18n="in_title"></h2></div>
+    <ul class="checklist" data-list="in_list"></ul>
+  </div>
+</section>
+<section class="section tight"><div class="wrap">
+  <div class="cta-band ">
+    <div><h2 data-i18n="c_title"></h2><p data-i18n="c_text"></p></div>
+    <div class="ctas"><a class="btn btn-light" href="contact.html"><span data-i18n="c_btn1"></span> <svg class="arr" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn btn-ghost" data-href="wa" href="#" target="_blank" rel="noopener" data-i18n="c_btn2">WhatsApp</a></div>
+  </div>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" aria-label="DWD Akademie">
+          <span class="brand-mark"><span class="brand-dwd">DWD</span><span class="brand-name">Akademie</span></span>
+          <span class="flagline" aria-hidden="true" style="width:128px"><i></i><i></i><i></i></span>
+        </a>
+        <p class="foot-about" data-i18n="foot_about"></p>
+      </div>
+      <div>
+        <h4 data-i18n="foot_pages">Pages</h4>
+        <ul>
+          <li><a href="allemand.html" data-i18n="nav_german">Allemand</a></li>
+          <li><a href="ausbildung.html" data-i18n="nav_ausbildung">Ausbildung</a></li>
+          <li><a href="italie.html"><span data-i18n="nav_italy">Italie</span> <span class="new-pill" data-i18n="new_label">Nouveau</span></a></li>
+          <li><a href="langues.html" data-i18n="nav_languages">Langues</a></li>
+          <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="foot_contact">Contact</h4>
+        <ul>
+          <li data-c="address"></li>
+          <li><a class="ltr" data-href="tel" href="#" data-c="phone"></a></li>
+          <li><a class="ltr" data-href="mail" href="#" data-c="email"></a></li>
+          <li><a data-href="fb" href="#" target="_blank" rel="noopener">Facebook · DWD Akademie</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy"><span>© <span data-c="year"></span> DWD Akademie. <span data-i18n="rights"></span></span><span lang="de">Dein Weg nach Deutschland</span></div>
+  </div>
+</footer>
+<a class="wa-float" data-href="wa" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4.1 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3z"/></svg>
+</a>
+<div class="toast" id="toast" role="status" hidden></div>
+<script src="assets/config.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
